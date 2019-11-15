@@ -56,3 +56,12 @@
 - Start the **rails** server: `rails s`, or start **rails**, **guard**, and **webpack-dev-server** in one instance: `foreman start -p 3000`
 
 - If you don't like **foreman**'s output (for example, it doesn't play nice with pry...) consider running `ruby ./bin/webpack-dev-server` and `bundle exec guard` in separate instances
+
+# Dev user
+
+-----------
+Seeding the database automatically adds a user to the system in case you want to skip profile set up. the credentials are:
+
+**email**: devuser@bedpost.me
+
+**password**: password
