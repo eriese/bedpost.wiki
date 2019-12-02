@@ -14,7 +14,7 @@
     eval "$(rbenv init -)"
 ```
 
-- Install **ruby** 2.5.1: `rbenv install 2.5.1`. This could take awhile.
+- Install **ruby** 2.5.7: `rbenv install 2.5.7`. This could take a while.
 
 - Update **rbenv**'s shims: `rbenv rehash`
 
@@ -36,11 +36,11 @@
 
 - Start the **mongodb** database: `mongod`. If you ran `mongodb` through brew services, you can skip this step.
 
-- In a separate shell instance, create and setup the database: `rake db:create && rake db:setup`
+- In a separate shell instance, create and setup the database: `rake db:setup`
 
-- Start the **rails** server: `rails s`, or run all the dev processes in one instance with `foreman start -p 3000`.
+- Start the **rails** server: `rails s`, _or_ start **rails**, **guard**, and **webpack-dev-server** in one instance: `foreman start -p 3000`
 
-- If you don't like **foreman**'s output (for example, it doesn't play nice with pry...) consider running `ruby ./bin/webpack-dev-server` and `bundle exec guard` in separate instances.
+- If you don't like **foreman**'s output (for example, it doesn't play nice with pry...) consider running `rails s`, `./bin/webpack-dev-server`, and `bundle exec guard` in separate instances.
 
 
 # Workflow
@@ -51,11 +51,9 @@
 
 - Start the **mongodb** database: `mongod`. you can skip this if you have **mongodb** running as a background service (`brew services start mongodb`)
 
-- In a new instance, setup database: `rake db:setup && rake db:create_indexes`
+- Start the **rails** server: `rails s`, _or_ start **rails**, **guard**, and **webpack-dev-server** in one instance: `foreman start -p 3000`
 
-- Start the **rails** server: `rails s`, or start **rails**, **guard**, and **webpack-dev-server** in one instance: `foreman start -p 3000`
-
-- If you don't like **foreman**'s output (for example, it doesn't play nice with pry...) consider running `ruby ./bin/webpack-dev-server` and `bundle exec guard` in separate instances
+- If you don't like **foreman**'s output (for example, it doesn't play nice with pry...) consider running `rails s`, `./bin/webpack-dev-server`, and `bundle exec guard` in separate instances
 
 # Dev user
 
