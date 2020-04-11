@@ -24,7 +24,12 @@
 
 - You may need to install **Xcode** command line tools (`xcode-select --install`)
 
-- Install **mongodb**: `brew install mongodb`. You can choose to run **mongodb** as a background service with `brew services start mongodb`
+- Install **mongodb**: 
+```
+brew tap mongodb/brew
+brew install mongodb-community
+``` 
+You can choose to run **mongodb** as a background service with `brew services start mongodb-community`
 
 - Make the database directory: ``sudo mkdir -p /data/db && sudo chown -R `id -un` /data/db``
 
